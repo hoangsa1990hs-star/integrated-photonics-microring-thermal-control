@@ -1,0 +1,221 @@
+{
+  "font": "Microsoft YaHei",
+  "style": {
+    "preset": "materials-pastel",
+    "source": "academic-figure reference-image-styles, user reference saved 2026-12-08",
+    "original_fill_hex": {
+      "coral": "#FCAFA8",
+      "apricot": "#FCD5AA",
+      "mint": "#ADD8CE",
+      "blue": "#B0D2EE",
+      "pink": "#F4C8D9",
+      "lavender": "#CDC4E3"
+    },
+    "derived_stroke_hex": {
+      "coral": "#BE8782",
+      "apricot": "#A89076",
+      "mint": "#7D9993",
+      "blue": "#8097AA",
+      "pink": "#AA8D98",
+      "lavender": "#9791A7"
+    },
+    "white_contrast": {
+      "coral": 3.009734228933976,
+      "apricot": 3.036493933659716,
+      "mint": 3.065780830129531,
+      "blue": 3.0325180232382216,
+      "pink": 3.0118063700075246,
+      "lavender": 3.0329177531987344
+    },
+    "method_mapping": {
+      "independent": {
+        "fill": "#FCAFA8",
+        "stroke": "#BE8782",
+        "linestyle": "--",
+        "marker": "o"
+      },
+      "boosted": {
+        "fill": "#FCD5AA",
+        "stroke": "#A89076",
+        "linestyle": "-.",
+        "marker": "s"
+      },
+      "decoupled": {
+        "fill": "#CDC4E3",
+        "stroke": "#9791A7",
+        "linestyle": ":",
+        "marker": "^"
+      },
+      "constrained": {
+        "fill": "#B0D2EE",
+        "stroke": "#8097AA",
+        "linestyle": "-",
+        "marker": "D"
+      }
+    },
+    "axes": "thin four-sided box, no grid",
+    "continuous_color_scale": "separate sequential thermal_blue, labeled 40–80 pm/K"
+  },
+  "original_data_files_unchanged": 23,
+  "original_data_sha256": {
+    "bandwidth_tradeoff.csv": "1a7c915a74f73b66125172cbe9070a25a7352b8f955ea6ae50c20103962640d8",
+    "cascade_boosted.csv": "7992d4dc94051baececb3ca36b04750124ea551e63cc637fb0dc697431ee1951",
+    "cascade_constrained.csv": "ca9784443a9c415d75b6b5cc317c556fe28fe48968974698a18aece8b1dd1b36",
+    "cascade_coupling_sweep.csv": "35cbb00a455aaa29329c240d07dafa97fe987b5741d8cb091646aa282d328582",
+    "cascade_decoupled.csv": "fed27256b2a94b4e19b3e7e1cd7f1b6c2aa4970c9994d573626abb04b1761f2d",
+    "cascade_delay_sweep.csv": "d88def746e6b6e48fc0bbbfd2b31b946ef3f11546a2de9d96b413d621a07b790",
+    "cascade_independent.csv": "a5bbafe619ce608ee3f5029794e7156ac305d0e5c79c8be6ce5b4dec7d941268",
+    "cascade_paired_100.csv": "97eba80333728a46068f41b76230e52179173b98b78c80e023ced1f5ba8d6f4e",
+    "cascade_spectra.csv": "5f33c980d02c6d2a60ed909bd4b1774df9afcb1033aaafa4714ffe53388767f1",
+    "cascade_unreachable_boosted.csv": "2c47c3ecf4b123f3cad3a4d5f637e6f8bdeb935b853455e630d3e01a315e7e39",
+    "cascade_unreachable_constrained.csv": "b1597641c56a8e10bee2f08b1580c36df85e7b9cfb316b58827315fc568b7c6f",
+    "cascade_unreachable_decoupled.csv": "7a2c061ea483a1e52aabf983f58588869cb14fd5f0f51790045eebbc89215425",
+    "cascade_unreachable_independent.csv": "4a4beb917a4cd15dd14374c622d135ea1ea508adeaa697ee5154321a97ef3540",
+    "checks.json": "94efb5a36ca76541d6fc5e014a1e0d9ac155a70daaeb1b799f00df355a70a516",
+    "closed_loop.csv": "89fe523f2818cb03f850e19771bb8e2f106d4cabc46d88be4e4accb6a029538c",
+    "environment.json": "10b85e7672c44bfb4ee5cbabfc3bbabffa19465ee4c1145ad3e26d64ea61f6ee",
+    "innovation_metrics.json": "baa909d741f9a9787c7fc92456bcaf107e03a42ec6d6680e4859f90aa7947026",
+    "metrics.json": "f6a10839b87326bebd70bb7018f88bb4af611ac39686ec0727492a7f9d34024a",
+    "open_loop.csv": "8c52067ed9d64d6c04590e058831c95338be3c6be6b28bb91af0bd4a195575f1",
+    "parameters.json": "8df84b4840e4c2ac35ea8a283de1bd39c271c188c6a6cdd61dce95e81cda6570",
+    "saturation.csv": "5904ba076ee59ed55a984bf44a8bc0330fb8f3f6469ece1dff62c1978ba0f4a5",
+    "sensitivity_200.csv": "925caaa7bf4805d5243acbb083ef0dc1dd692cd2c78f47e86dcabd915c8844a0",
+    "spectrum.csv": "3f38c2e072bd2bfeb18402ff1a8769578fd99aed922c8f89257abd79f06c3cf9"
+  },
+  "figures": [
+    {
+      "figure": "01_spectrum_tradeoff",
+      "sources": [
+        "data/spectrum.csv",
+        "data/bandwidth_tradeoff.csv"
+      ],
+      "svg_text_nodes": 38,
+      "size_inches": [
+        6.4,
+        2.8
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "02_control_response",
+      "sources": [
+        "data/open_loop.csv",
+        "data/closed_loop.csv",
+        "data/metrics.json"
+      ],
+      "svg_text_nodes": 41,
+      "size_inches": [
+        6.4,
+        4.75
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "03_recovery_power",
+      "sources": [
+        "data/closed_loop.csv",
+        "data/parameters.json",
+        "data/metrics.json"
+      ],
+      "svg_text_nodes": 32,
+      "size_inches": [
+        6.4,
+        2.65
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "04_sensor_saturation",
+      "sources": [
+        "data/saturation.csv",
+        "data/parameters.json",
+        "data/metrics.json",
+        "figure_data/dual_probe_response.csv"
+      ],
+      "svg_text_nodes": 38,
+      "size_inches": [
+        6.4,
+        2.8
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "05_sensitivity",
+      "sources": [
+        "data/sensitivity_200.csv"
+      ],
+      "svg_text_nodes": 43,
+      "size_inches": [
+        6.4,
+        2.7
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "06_equal_bandwidth_cascade",
+      "sources": [
+        "data/cascade_spectra.csv"
+      ],
+      "svg_text_nodes": 34,
+      "size_inches": [
+        6.4,
+        2.75
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "07_coupled_control_ablation",
+      "sources": [
+        "data/cascade_independent.csv",
+        "data/cascade_boosted.csv",
+        "data/cascade_decoupled.csv",
+        "data/cascade_constrained.csv",
+        "data/innovation_metrics.json"
+      ],
+      "svg_text_nodes": 67,
+      "size_inches": [
+        6.4,
+        4.8
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "08_robustness_tradeoffs",
+      "sources": [
+        "data/cascade_coupling_sweep.csv",
+        "data/cascade_paired_100.csv",
+        "data/cascade_delay_sweep.csv"
+      ],
+      "svg_text_nodes": 47,
+      "size_inches": [
+        6.4,
+        3.0
+      ],
+      "png_dpi": 320
+    },
+    {
+      "figure": "09_bounded_allocation",
+      "sources": [
+        "data/cascade_unreachable_independent.csv",
+        "data/cascade_unreachable_boosted.csv",
+        "data/cascade_unreachable_decoupled.csv",
+        "data/cascade_unreachable_constrained.csv"
+      ],
+      "svg_text_nodes": 34,
+      "size_inches": [
+        6.4,
+        2.8
+      ],
+      "png_dpi": 320
+    }
+  ],
+  "checks": {
+    "paired_samples_retained": 100,
+    "paired_improved": 83,
+    "paired_not_improved": 17,
+    "single_samples_retained": 200,
+    "svg_text_editable": true,
+    "no_smoothing_or_decimation": true,
+    "model_rerun": false
+  }
+}

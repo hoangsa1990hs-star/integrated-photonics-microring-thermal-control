@@ -1,0 +1,369 @@
+{
+  "per_ring_bandwidth_GHz": 46.617947528371204,
+  "structures": [
+    {
+      "per_ring_GHz": 30.0,
+      "composite_GHz": 29.999999999999872,
+      "internal_peak_loss_dB": 0.23029702985769424,
+      "total_crosstalk_dB": -17.772001032001207,
+      "adjacent_rejection_dB": 22.413391538028193
+    },
+    {
+      "per_ring_GHz": 30.0,
+      "composite_GHz": 19.307016651991994,
+      "internal_peak_loss_dB": 0.4605940597153884,
+      "total_crosstalk_dB": -41.414662379032016,
+      "adjacent_rejection_dB": 44.82678307605639
+    },
+    {
+      "per_ring_GHz": 46.617947528371204,
+      "composite_GHz": 29.999999999999922,
+      "internal_peak_loss_dB": 0.29512106545720157,
+      "total_crosstalk_dB": -33.82457804216088,
+      "adjacent_rejection_dB": 37.24145276623783
+    }
+  ],
+  "additional_route_monitor_loss_dB": 0.28729610804900174,
+  "cascade_peak_including_route_monitor_dB": 0.5824171735062034,
+  "actual_G_nm_mW": [
+    [
+      0.1,
+      0.06
+    ],
+    [
+      0.06,
+      0.1
+    ]
+  ],
+  "calibrated_G_nm_mW": [
+    [
+      0.09993223837478177,
+      0.060222456545580505
+    ],
+    [
+      0.05986605449605876,
+      0.09971144519108525
+    ]
+  ],
+  "calibration_relative_frobenius_error": 0.002389343900666425,
+  "gain_matrix_condition": 4.000000000000002,
+  "nominal": {
+    "independent": {
+      "peak_excess_dB": 1.3282191837872301,
+      "differential_peak_dB": 1.3282191837872301,
+      "differential_IAE_pm_ms": 32.58686257898455,
+      "recovery_to_0p1dB_us": 410.0000000000006,
+      "recovery_censored_at_2ms": false,
+      "late_rms_pm": 0.057305163595401935,
+      "power_ripple_std_mW": 0.00505983990859492,
+      "mean_total_heater_mW": 8.693145998472808,
+      "max_power_mW": 7.266110492676523,
+      "min_power_mW": 1.239547377098265,
+      "saturation_fraction": 0.0,
+      "late_mean_excess_dB": 1.651776103459754e-06
+    },
+    "boosted": {
+      "peak_excess_dB": 0.5240238327984816,
+      "differential_peak_dB": 0.5240238327984816,
+      "differential_IAE_pm_ms": 12.557027226821187,
+      "recovery_to_0p1dB_us": 200.0000000000005,
+      "recovery_censored_at_2ms": false,
+      "late_rms_pm": 0.10877809602522949,
+      "power_ripple_std_mW": 0.013388990194487447,
+      "mean_total_heater_mW": 8.689539203845314,
+      "max_power_mW": 7.296318330332284,
+      "min_power_mW": 1.2220372375859152,
+      "saturation_fraction": 0.0,
+      "late_mean_excess_dB": 5.951770647036781e-06
+    },
+    "decoupled": {
+      "peak_excess_dB": 0.5263928956389141,
+      "differential_peak_dB": 0.5229214426193503,
+      "differential_IAE_pm_ms": 12.456972738863529,
+      "recovery_to_0p1dB_us": 200.0000000000005,
+      "recovery_censored_at_2ms": false,
+      "late_rms_pm": 0.07047303089646123,
+      "power_ripple_std_mW": 0.01164531127453084,
+      "mean_total_heater_mW": 8.69682404736592,
+      "max_power_mW": 7.2829365163582995,
+      "min_power_mW": 1.221540664488499,
+      "saturation_fraction": 0.0,
+      "late_mean_excess_dB": 2.498098177824041e-06
+    },
+    "constrained": {
+      "peak_excess_dB": 0.5263928956389132,
+      "differential_peak_dB": 0.5229214426193494,
+      "differential_IAE_pm_ms": 12.456972738863499,
+      "recovery_to_0p1dB_us": 200.0000000000005,
+      "recovery_censored_at_2ms": false,
+      "late_rms_pm": 0.07047303089646105,
+      "power_ripple_std_mW": 0.011645311274531014,
+      "mean_total_heater_mW": 8.69682404736592,
+      "max_power_mW": 7.2829365163583,
+      "min_power_mW": 1.2215406644884967,
+      "saturation_fraction": 0.0,
+      "late_mean_excess_dB": 2.4980981778240406e-06
+    }
+  },
+  "nominal_IAE_reduction_percent": 61.773022153728085,
+  "paired_cases": 100,
+  "box_beats_independent_IAE_count": 83,
+  "paired_IAE_ratio_median": 0.6475080497242365,
+  "paired_IAE_ratio_min": 0.19901185205148034,
+  "paired_IAE_ratio_max": 1.4991248000804618,
+  "paired_IAE_ratio_q10_q90": [
+    0.41019280129009655,
+    1.098339605293038
+  ],
+  "stress_rho0p8": {
+    "independent": {
+      "peak_excess_dB": 2.204515321442451,
+      "differential_peak_dB": 2.204515321442451,
+      "differential_IAE_pm_ms": 173.95839887960835,
+      "recovery_to_0p1dB_us": null,
+      "recovery_censored_at_2ms": true,
+      "late_rms_pm": 56.57671796030628,
+      "power_ripple_std_mW": 0.006046118406504247,
+      "mean_total_heater_mW": 7.930616037808624,
+      "max_power_mW": 8.027651667156873,
+      "min_power_mW": 0.0,
+      "saturation_fraction": 0.4631710362047441,
+      "late_mean_excess_dB": 1.3695118501695427
+    },
+    "boosted": {
+      "peak_excess_dB": 1.39761198006099,
+      "differential_peak_dB": 1.39761198006099,
+      "differential_IAE_pm_ms": 155.8441513689214,
+      "recovery_to_0p1dB_us": null,
+      "recovery_censored_at_2ms": true,
+      "late_rms_pm": 56.57754453943232,
+      "power_ripple_std_mW": 0.04005244708274323,
+      "mean_total_heater_mW": 7.942322066183712,
+      "max_power_mW": 8.173465658928743,
+      "min_power_mW": 0.0,
+      "saturation_fraction": 0.4943820224719101,
+      "late_mean_excess_dB": 1.3695468423552544
+    },
+    "decoupled": {
+      "peak_excess_dB": 4.281027818756038,
+      "differential_peak_dB": 4.258276649226071,
+      "differential_IAE_pm_ms": 373.73042556602815,
+      "recovery_to_0p1dB_us": null,
+      "recovery_censored_at_2ms": true,
+      "late_rms_pm": 107.00229162530295,
+      "power_ripple_std_mW": 0.038312258048697166,
+      "mean_total_heater_mW": 8.285847366084601,
+      "max_power_mW": 8.855589850802684,
+      "min_power_mW": 0.0,
+      "saturation_fraction": 0.4943820224719101,
+      "late_mean_excess_dB": 4.171652703404842
+    },
+    "constrained": {
+      "peak_excess_dB": 0.9272444791263084,
+      "differential_peak_dB": 0.9272444791263084,
+      "differential_IAE_pm_ms": 169.51972515785735,
+      "recovery_to_0p1dB_us": null,
+      "recovery_censored_at_2ms": true,
+      "late_rms_pm": 44.182530990960814,
+      "power_ripple_std_mW": 0.0023066035775197477,
+      "mean_total_heater_mW": 7.761858600621294,
+      "max_power_mW": 7.632549347643499,
+      "min_power_mW": 0.0,
+      "saturation_fraction": 0.4943820224719101,
+      "late_mean_excess_dB": 0.9272093216517351
+    }
+  },
+  "verification": {
+    "box_optimizer_max_objective_difference": 7.041589533685055e-13,
+    "sensor_jacobian": [
+      [
+        0.9999999999156893,
+        0.0
+      ],
+      [
+        -1.47996980440794e-11,
+        0.9999999999156893
+      ]
+    ],
+    "unconstrained_and_box_same_without_saturation": true,
+    "equal_bandwidth_checked": true
+  },
+  "paired_peak_max_by_method": [
+    2.025279114551297,
+    0.8782282638704,
+    2.2652922010278775,
+    0.8191162150622828
+  ],
+  "delay_sweep": [
+    [
+      0.0,
+      "independent",
+      1.3282191837872301,
+      1.651776103459754e-06
+    ],
+    [
+      0.0,
+      "boosted",
+      0.5240238327984816,
+      5.951770647036781e-06
+    ],
+    [
+      0.0,
+      "decoupled",
+      0.5263928956389141,
+      2.498098177824041e-06
+    ],
+    [
+      0.0,
+      "constrained",
+      0.5263928956389132,
+      2.4980981778240406e-06
+    ],
+    [
+      10.0,
+      "independent",
+      1.4450234894826341,
+      2.1893889136648926e-06
+    ],
+    [
+      10.0,
+      "boosted",
+      0.6426060103671968,
+      1.4880973784929965e-05
+    ],
+    [
+      10.0,
+      "decoupled",
+      0.6479434008748912,
+      2.9601448826185926e-06
+    ],
+    [
+      10.0,
+      "constrained",
+      0.6479434008748912,
+      2.9601448826185926e-06
+    ],
+    [
+      20.0,
+      "independent",
+      1.5844653510665423,
+      3.0012029006787805e-06
+    ],
+    [
+      20.0,
+      "boosted",
+      3.967747894750804,
+      0.6811140495154313
+    ],
+    [
+      20.0,
+      "decoupled",
+      0.8563726147467612,
+      3.4053321730467405e-06
+    ],
+    [
+      20.0,
+      "constrained",
+      0.8563726147467612,
+      3.4053321730467405e-06
+    ],
+    [
+      30.000000000000004,
+      "independent",
+      1.749003436507666,
+      4.094066595194814e-06
+    ],
+    [
+      30.000000000000004,
+      "boosted",
+      8.892099751864539,
+      2.377761828709127
+    ],
+    [
+      30.000000000000004,
+      "decoupled",
+      1.1124123553616005,
+      3.964707985427105e-06
+    ],
+    [
+      30.000000000000004,
+      "constrained",
+      1.1124123553615988,
+      3.964707985427105e-06
+    ],
+    [
+      40.0,
+      "independent",
+      1.9358733176586007,
+      1.5270626903209623e-05
+    ],
+    [
+      40.0,
+      "boosted",
+      11.26334340347127,
+      4.097490182597178
+    ],
+    [
+      40.0,
+      "decoupled",
+      1.3677068165456245,
+      4.968101038328763e-06
+    ],
+    [
+      40.0,
+      "constrained",
+      1.3677068165456236,
+      4.968101038323964e-06
+    ],
+    [
+      50.0,
+      "independent",
+      2.4563169977528556,
+      0.44733473127078316
+    ],
+    [
+      50.0,
+      "boosted",
+      14.151819972033834,
+      5.488507662358105
+    ],
+    [
+      50.0,
+      "decoupled",
+      1.642895671233692,
+      7.236959570142024e-06
+    ],
+    [
+      50.0,
+      "constrained",
+      1.6428956712336928,
+      7.237604020685053e-06
+    ]
+  ],
+  "assumptions": {
+    "ideal_locked_initialization": true,
+    "calibration_step_mW": 0.05,
+    "calibration_averages": 256,
+    "monitor_noise_std": 0.001,
+    "tap_fraction": 0.01,
+    "route_loss_dB": 0.2,
+    "controller_Kp": 20.0,
+    "controller_Ki": 200000.0,
+    "thermal_tau_us": [
+      100,
+      100
+    ],
+    "sample_period_us": 10,
+    "nominal_temperature_steps_K": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ]
+    ],
+    "baseline_not_claimed_globally_optimal": true
+  }
+}

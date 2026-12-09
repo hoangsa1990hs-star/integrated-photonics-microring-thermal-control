@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex,font=\small,line width=0.7pt,text=ink,
+ cb/.style={draw=optic,fill=opticfill,rounded corners=2pt,align=center,minimum height=12mm,text width=22mm,inner sep=2.5mm},
+ mon/.style={cb,draw=signal,fill=signalfill}]
+\node[cb] (r1) {微环 1\\$D_1,\;x_1$};
+\node[mon,right=7mm of r1] (m) {中间监测\\$M_+,\;M_-$};
+\node[cb,right=7mm of m] (r2) {微环 2\\$D_2,\;x_2$};
+\node[mon,right=7mm of r2] (z) {末端监测\\$Z_+,\;Z_-$};
+\node[cb,draw=thermal,fill=thermalfill,below=17mm of m,text width=48mm] (ctrl) {双误差估计与受限热分配\\$\widehat x_1,\widehat x_2\;\longrightarrow\;P_1,P_2$};
+\draw[->,draw=optic] ([xshift=-7mm]r1.west)--(r1.west);
+\draw[->,draw=optic] (r1)--(m);\draw[->,draw=optic] (m)--(r2);\draw[->,draw=optic] (r2)--(z);
+\draw[->,draw=optic] (z.east)--++(7mm,0);
+\draw[->,draw=signal] (m.south)--(ctrl.north);
+\draw[->,draw=signal] (z.south)|-(ctrl.east);
+\draw[->,draw=thermal,dashed] (ctrl.west)-|(r1.south);
+\draw[->,draw=thermal,dashed] ([xshift=12mm]ctrl.north)-|(r2.south);
+\draw[<->,dashed,draw=thermal] (r1.north) to[bend left=25] node[above,font=\footnotesize,text=ink]{热耦合 $G_{12},G_{21}$} (r2.north);
+\end{tikzpicture}

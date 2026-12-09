@@ -1,0 +1,14 @@
+{
+  "passivity": true,
+  "periodic_bandwidth_GHz": 29.999999999999872,
+  "lorentz_half_power": true,
+  "timestep_max_difference_pm": 1.229259521586059,
+  "timestep_5_to_2p5us_max_difference_pm": 0.5724051735126572,
+  "noiseless_peak_loss_dB_by_dt": [
+    0.6446537159070885,
+    0.6046321536831165,
+    0.5862514096038942
+  ],
+  "fsr_exceeds_grid_span": true,
+  "cmt_periodic_max_abs_dB_within_200GHz": 0.10967820921627391
+}

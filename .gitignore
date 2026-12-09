@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+audits/**/rerun/
+qa_visual/
+.env
+.env.*
+*.pem
+*.key
+*.aux
+*.log
+*.out
+*.toc
+.venv/

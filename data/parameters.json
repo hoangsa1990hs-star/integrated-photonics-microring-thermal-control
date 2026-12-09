@@ -1,0 +1,18 @@
+{
+  "center_frequency_Hz": 230600000000000.0,
+  "group_index": 4.2,
+  "radius_um": 5.0,
+  "propagation_loss_dB_cm": 3.0,
+  "bandwidth_GHz": 30.0,
+  "spacing_GHz": 200.0,
+  "heater_efficiency_nm_mW": 0.1,
+  "thermal_sensitivity_nm_K": 0.06,
+  "time_constant_s": 0.0001,
+  "power_max_mW": 20.0,
+  "cold_detuning_nm": -0.8,
+  "Kp_mW_nm": 20.0,
+  "Ki_mW_nm_s": 200000.0,
+  "sample_period_s": 1e-05,
+  "probe_offset_nm": 0.04,
+  "normalized_power_noise_std": 0.001
+}

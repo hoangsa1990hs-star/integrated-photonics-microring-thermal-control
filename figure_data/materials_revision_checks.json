@@ -1,0 +1,14 @@
+{
+  "protected_data_and_model_files": 25,
+  "all_protected_sha256_match": true,
+  "body_prose_outside_diagrams_unchanged": true,
+  "page_count": 16,
+  "preset_fill_colors_exact": true,
+  "minimum_line_contrast": 3.009734228933976,
+  "visual_review": "passed: all 9 data figures, 16-page contact sheets, full-size pages 4, 7, 13, and grayscale/deuteranopia previews",
+  "accessibility_preview": "grayscale and deuteranopia approximation; complementary marker/linestyle encoding",
+  "limitations": "Dense noise trajectories overlap; use the adjacent text/table for precise method-wise ripple comparison. No universal color-vision certification is claimed.",
+  "builtin_latex_compilation": "success",
+  "identity_on_one_visual_line": true,
+  "review_rounds": 2
+}

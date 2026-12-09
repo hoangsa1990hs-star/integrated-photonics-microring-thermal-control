@@ -1,0 +1,253 @@
+{
+  "rerun": [
+    {
+      "file": "bandwidth_tradeoff.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_boosted.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_constrained.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_coupling_sweep.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_decoupled.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_delay_sweep.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_independent.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_paired_100.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_spectra.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_unreachable_boosted.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_unreachable_constrained.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_unreachable_decoupled.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "cascade_unreachable_independent.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "checks.json",
+      "byte_identical": true
+    },
+    {
+      "file": "closed_loop.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "environment.json",
+      "same_scientific_environment": true
+    },
+    {
+      "file": "innovation_metrics.json",
+      "byte_identical": true
+    },
+    {
+      "file": "metrics.json",
+      "byte_identical": true
+    },
+    {
+      "file": "open_loop.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "parameters.json",
+      "byte_identical": true
+    },
+    {
+      "file": "saturation.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "sensitivity_200.csv",
+      "byte_identical": true
+    },
+    {
+      "file": "spectrum.csv",
+      "byte_identical": true
+    }
+  ],
+  "spectrum_max_difference": {
+    "drop": 2.481348460037225e-14,
+    "through": 1.3758438832667252e-13
+  },
+  "independent_optics": {
+    "center_wavelength_nm": 1300.0540242844754,
+    "fsr_GHz": 2272.0691234461624,
+    "coupler_power_fraction": 0.039585215844453625,
+    "single_peak_loss_dB": 0.23023143050511188,
+    "single_leakage_dB": -17.772001032001622,
+    "dual_leakage_dB": -33.824578042160894,
+    "per_ring_bandwidth_GHz": 46.61794752837098,
+    "composite_bandwidth_GHz": 29.999999999999858,
+    "peak_loss_with_assumed_routing_dB": 0.5824171735061954,
+    "one_dB_detuning_pm": 43.030926191572306,
+    "one_dB_temperature_tolerance_K": 0.7171821031928718,
+    "passivity_max_sum": 0.9999780902678388
+  },
+  "single_ring": {
+    "open_loop": {
+      "state_max_error_nm": 4.996003610813204e-16,
+      "loss_max_error_dB": 5.329070518200751e-15,
+      "controller_max_error_mW": 0.0,
+      "peak_loss_dB": 13.073765323682093,
+      "recovery_to_1dB_us": null,
+      "recovery_censored_at_2ms": true,
+      "final_detuning_pm": 356.39461537897785
+    },
+    "closed_loop": {
+      "state_max_error_nm": 4.909267437014364e-16,
+      "loss_max_error_dB": 8.881784197001252e-16,
+      "controller_max_error_mW": 0.0,
+      "peak_loss_dB": 0.64487828248247,
+      "recovery_to_1dB_us": 0,
+      "recovery_censored_at_2ms": false,
+      "final_detuning_pm": 1.6088739956258795
+    },
+    "saturation": {
+      "state_max_error_nm": 9.992007221626409e-16,
+      "loss_max_error_dB": 7.105427357601002e-15,
+      "controller_max_error_mW": 0.0,
+      "peak_loss_dB": 22.13939244762992,
+      "recovery_to_1dB_us": null,
+      "recovery_censored_at_2ms": true,
+      "final_detuning_pm": 400.0000000000001
+    }
+  },
+  "dual_ring": {
+    "independent": {
+      "state_max_error_nm": 1.3877787807814457e-17,
+      "loss_max_error_dB": 1.021405182655144e-14,
+      "controller_max_error_mW": 0.0,
+      "IAE_pm_ms": 32.58686257898455,
+      "IAE_full_closed_interval_pm_ms": 32.58817795828808,
+      "full_interval_change_percent": 0.004036532514728464,
+      "recovery_us": 410.0000000000006,
+      "ripple_mW": 0.00505983990859492,
+      "rms_detuning_pm": 0.057305163595401935
+    },
+    "boosted": {
+      "state_max_error_nm": 1.214306433183765e-17,
+      "loss_max_error_dB": 4.551914400963142e-15,
+      "controller_max_error_mW": 0.0,
+      "IAE_pm_ms": 12.557027226821187,
+      "IAE_full_closed_interval_pm_ms": 12.559543884190493,
+      "full_interval_change_percent": 0.02004182458035242,
+      "recovery_us": 200.0000000000005,
+      "ripple_mW": 0.013388990194487447,
+      "rms_detuning_pm": 0.10877809602522949
+    },
+    "decoupled": {
+      "state_max_error_nm": 1.3877787807814457e-17,
+      "loss_max_error_dB": 4.6629367034256575e-15,
+      "controller_max_error_mW": 0.0,
+      "IAE_pm_ms": 12.456972738863529,
+      "IAE_full_closed_interval_pm_ms": 12.4575722496629,
+      "full_interval_change_percent": 0.004812652415142615,
+      "recovery_us": 200.0000000000005,
+      "ripple_mW": 0.01164531127453084,
+      "rms_detuning_pm": 0.07047303089646123
+    },
+    "constrained": {
+      "state_max_error_nm": 1.3877787807814457e-17,
+      "loss_max_error_dB": 4.6629367034256575e-15,
+      "controller_max_error_mW": 2.617905892066119e-13,
+      "IAE_pm_ms": 12.456972738863499,
+      "IAE_full_closed_interval_pm_ms": 12.457572249662869,
+      "full_interval_change_percent": 0.004812652415142615,
+      "recovery_us": 200.0000000000005,
+      "ripple_mW": 0.011645311274531014,
+      "rms_detuning_pm": 0.07047303089646105
+    }
+  },
+  "IAE_endpoint_omission_stress": [
+    {
+      "method": "independent",
+      "reported_IAE": 173.95839887960835,
+      "full_interval_IAE": 174.75997781935047,
+      "change_percent": 0.46078771988287137
+    },
+    {
+      "method": "boosted",
+      "reported_IAE": 155.8441513689214,
+      "full_interval_IAE": 156.65281993371983,
+      "change_percent": 0.5188956773129805
+    },
+    {
+      "method": "decoupled",
+      "reported_IAE": 373.73042556602815,
+      "full_interval_IAE": 375.776174577225,
+      "change_percent": 0.5473862632667581
+    },
+    {
+      "method": "constrained",
+      "reported_IAE": 169.51972515785735,
+      "full_interval_IAE": 170.3956587888208,
+      "change_percent": 0.5167148720585768
+    }
+  ],
+  "nominal_reduction_percent": 61.773022153728085,
+  "nominal_reduction_full_interval_percent": 61.77272547852108,
+  "calibration_relative_error": 0.002389343900666425,
+  "paired_summary": {
+    "rows": 400,
+    "paired_trials": 100,
+    "improved": 83,
+    "not_improved": 17,
+    "median_ratio": 0.6475080497242365,
+    "ratio_range": [
+      0.19901185205148034,
+      1.4991248000804618
+    ],
+    "max_peak_by_method": {
+      "independent": 2.025279114551297,
+      "boosted": 0.8782282638704,
+      "decoupled": 2.2652922010278775,
+      "constrained": 0.8191162150622828
+    }
+  },
+  "single_sensitivity": {
+    "samples": 200,
+    "worst_peak_dB": 1.5420075629140948,
+    "worst_recovery_us": 190.00000000000006,
+    "worst_late_peak_dB": 0.006752048737033015
+  },
+  "static_stress": {
+    "required_power_mW": [
+      -2.222222222222221,
+      9.777777777777777
+    ],
+    "constrained_least_squares_mW": [
+      9.809521959569284e-23,
+      7.609756097560976
+    ],
+    "constrained_rms_residual_pm": 44.17261042993861
+  },
+  "original_scientific_files_unchanged": 54
+}

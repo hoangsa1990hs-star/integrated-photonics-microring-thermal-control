@@ -1,0 +1,56 @@
+{
+  "preset": "materials-pastel",
+  "source": "academic-figure reference-image-styles, user reference saved 2026-12-08",
+  "original_fill_hex": {
+    "coral": "#FCAFA8",
+    "apricot": "#FCD5AA",
+    "mint": "#ADD8CE",
+    "blue": "#B0D2EE",
+    "pink": "#F4C8D9",
+    "lavender": "#CDC4E3"
+  },
+  "derived_stroke_hex": {
+    "coral": "#BE8782",
+    "apricot": "#A89076",
+    "mint": "#7D9993",
+    "blue": "#8097AA",
+    "pink": "#AA8D98",
+    "lavender": "#9791A7"
+  },
+  "white_contrast": {
+    "coral": 3.009734228933976,
+    "apricot": 3.036493933659716,
+    "mint": 3.065780830129531,
+    "blue": 3.0325180232382216,
+    "pink": 3.0118063700075246,
+    "lavender": 3.0329177531987344
+  },
+  "method_mapping": {
+    "independent": {
+      "fill": "#FCAFA8",
+      "stroke": "#BE8782",
+      "linestyle": "--",
+      "marker": "o"
+    },
+    "boosted": {
+      "fill": "#FCD5AA",
+      "stroke": "#A89076",
+      "linestyle": "-.",
+      "marker": "s"
+    },
+    "decoupled": {
+      "fill": "#CDC4E3",
+      "stroke": "#9791A7",
+      "linestyle": ":",
+      "marker": "^"
+    },
+    "constrained": {
+      "fill": "#B0D2EE",
+      "stroke": "#8097AA",
+      "linestyle": "-",
+      "marker": "D"
+    }
+  },
+  "axes": "thin four-sided box, no grid",
+  "continuous_color_scale": "separate sequential thermal_blue, labeled 40–80 pm/K"
+}

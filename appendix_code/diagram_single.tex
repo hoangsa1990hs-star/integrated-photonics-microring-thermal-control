@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex,font=\small,line width=0.7pt,text=ink,
+ box/.style={draw=optic,fill=opticfill,rounded corners=2pt,align=center,minimum height=12mm,text width=30mm,inner sep=3mm},
+ elec/.style={box,draw=signal,fill=signalfill},
+ heat/.style={box,draw=thermal,fill=thermalfill}]
+\node[box] (in) {目标载频\\双探针输入};
+\node[box,right=10mm of in] (ring) {双总线微环\\下载端输出};
+\node[elec,right=10mm of ring] (mon) {双探针功率读出\\输入归一化};
+\node[elec,below=14mm of mon] (pi) {局部失谐估计\\PI 控制与限幅};
+\node[heat,left=10mm of pi] (heater) {微加热器\\一阶热响应};
+\node[heat,draw=disturbance,fill=disturbancefill,dashed,left=10mm of heater] (env) {环境温度扰动\\冷态失谐偏置};
+\draw[->,draw=optic] (in)--(ring);\draw[->,draw=optic] (ring)--(mon);
+\draw[->,draw=signal] (mon)--node[right,font=\footnotesize,text=ink]{功率观测}(pi);
+\draw[->,draw=signal] (pi)--(heater);
+\draw[->,draw=thermal,dashed] (heater)--node[right,font=\footnotesize,text=ink]{热调谐}(ring);
+\draw[->,draw=thermal,dashed] (env)--(heater);
+\end{tikzpicture}
