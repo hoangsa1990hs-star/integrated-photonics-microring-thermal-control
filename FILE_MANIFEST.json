@@ -6,18 +6,18 @@
   },
   {
     "file": ".github/ISSUE_TEMPLATE/bug_report.md",
-    "bytes": 521,
-    "sha256": "394858cc587aa8fca013f4b966cc916f4e0618aa85cbae3f5f922f16f4be312e"
+    "bytes": 527,
+    "sha256": "38b035e98c0150b04657e1b9b97afcf507f97f22e4405c83aadf38ef9934fc8c"
   },
   {
     "file": ".github/pull_request_template.md",
-    "bytes": 398,
-    "sha256": "4efcf6ced220578cc4ee7f8e6522e9e3ec8692440e56c89284276b2d6822a7c9"
+    "bytes": 383,
+    "sha256": "74944b7c453053cc12028f40e66c5614cfcf2b2f5f49e1bcd11124da12f3dc41"
   },
   {
     "file": ".github/workflows/verify.yml",
-    "bytes": 2096,
-    "sha256": "9385bf1d1e0c0c700fc16f48baf8c79a39da23582235624a46d2198ad0114c04"
+    "bytes": 2105,
+    "sha256": "cd13a36aead45f747a73dc356eab5a6a96a599225349bef873b98c2be9359a1d"
   },
   {
     "file": ".gitignore",
@@ -26,23 +26,23 @@
   },
   {
     "file": "CHANGELOG.md",
-    "bytes": 1576,
-    "sha256": "6a160439bdc4199ba3e13efdd2f95fcff5129e4a1a9e7a2be35d2936ff6348f5"
+    "bytes": 1757,
+    "sha256": "266eff9a2a80ac692efef7c00e297d70d9809f6be944625c0ba2d2c965587154"
   },
   {
     "file": "CITATION.cff",
-    "bytes": 835,
-    "sha256": "6609cfd639a963d07049f57b26abcb535b56e84fcc56d9566e1830dd1dd87805"
+    "bytes": 833,
+    "sha256": "c199df8731d0f32907450075e8c46c1c91ba7b2785af0a9a01ff28ca68133be5"
   },
   {
     "file": "CONTRIBUTING.md",
-    "bytes": 1635,
-    "sha256": "3bf4eed7aafbb11ee1eb957408aa50fe4497ff35713be687b0ad4f5c63411b16"
+    "bytes": 1668,
+    "sha256": "e0ae2b4c84209c829075f6883f5cdd2baa0e269cff2f120bba1efa0545953eaf"
   },
   {
     "file": "README.md",
-    "bytes": 6485,
-    "sha256": "46590e8d77b45608852d6a4396ee9d00ef7cb3468ee13b308868dda767e2fddd"
+    "bytes": 6071,
+    "sha256": "b4194d2fa255b3d7637b562e10988933a54f18b1858d22b941cfc0fe8de05b0e"
   },
   {
     "file": "RIGHTS.md",
@@ -51,8 +51,8 @@
   },
   {
     "file": "RUNNING.md",
-    "bytes": 5845,
-    "sha256": "7d6abfb01b35a52785144390b51a0e0e1c9f7daabc4bf882f5839b1bebc0c123"
+    "bytes": 5810,
+    "sha256": "10c8a1994ed06d38f7e13118d2e13090954a7db680b59806eb8508039b158640"
   },
   {
     "file": "SOURCE_NOTES.md",
@@ -221,13 +221,13 @@
   },
   {
     "file": "docs/data-schema.md",
-    "bytes": 5381,
-    "sha256": "801709f67d333aca2607964fbf46f86567813d28fa3f02a74ef9381bef09ac02"
+    "bytes": 5396,
+    "sha256": "68c5162ee1d24769c75b5dc986e4a365e7480a1ce50eddafa397dfde9ddb3b71"
   },
   {
     "file": "docs/maintenance.md",
-    "bytes": 1621,
-    "sha256": "213fe943c5a3f73534d0d20e3e9e06ec242d60d4ab57405cef84ee6d0fcd8700"
+    "bytes": 1624,
+    "sha256": "63d77687a66d31d4ba2870107e979878494d4a7c252c4841405f629644b6e9e4"
   },
   {
     "file": "docs/model.md",
@@ -236,8 +236,8 @@
   },
   {
     "file": "docs/results.md",
-    "bytes": 3295,
-    "sha256": "c740a88058a579cea5644c1c6919cad228815590ba481e5aeb48359d114940c6"
+    "bytes": 3403,
+    "sha256": "2d32c44c4b44714f4e64918c06b4c7a39d17aec1a2e0180fb55b5be3414482ad"
   },
   {
     "file": "figure_data/dual_probe_response.csv",

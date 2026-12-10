@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "如使用本项目，请注明软件版本及提交号；这是一项课程数值研究。"
+message: "如使用本课程论文的配套代码或数据，请注明版本及提交号。"
 type: software
 title: "双微环滤波与温漂补偿：等带宽级联与受限热解耦的联合设计"
 authors:
@@ -10,7 +10,7 @@ version: 1.1.0
 date-released: 2026-12-10
 repository-code: "https://github.com/hoangsa1990hs-star/integrated-photonics-microring-thermal-control"
 url: "https://github.com/hoangsa1990hs-star/integrated-photonics-microring-thermal-control"
-abstract: "面向 CW-WDM 的双微环滤波、失谐观测及有界热控制课程研究；提供模型仿真数据与可执行复算核查。"
+abstract: "集成光子学课程论文配套材料，包括双微环滤波、失谐估计及热串扰补偿的仿真代码、数据和运行说明。"
 keywords:
   - integrated photonics
   - microring resonator

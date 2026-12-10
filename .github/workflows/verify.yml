@@ -1,4 +1,4 @@
-name: Reproducibility
+name: 课程论文运行检查
 
 on:
   push:

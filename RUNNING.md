@@ -1,6 +1,6 @@
 # 运行说明与指标定义
 
-## 推荐入口：隔离运行
+## 推荐运行方式
 
 建议使用 Python 3.11 虚拟环境安装固定依赖。
 
@@ -26,7 +26,7 @@ python tools/reproduce.py --mode full
 
 完整模式先比较新结果与发布基线，再用审计参数 `--skip-rerun` 省去重复计算；复振幅传输、热状态方程和指标检查仍全部执行。浮点比较采用 `rtol=1e-7`、`atol=1e-8`，同时记录字节是否一致。`environment.json` 记录实际平台，不要求与原机器逐字相同。
 
-## 兼容的脚本入口
+## 单独运行脚本
 
 ```bash
 python simulate.py
@@ -34,7 +34,7 @@ python innovation.py
 python plot_paper.py
 ```
 
-旧入口会覆盖根目录对应的 data/ 和 figures/。复核论文结果优先使用隔离入口。历史审计程序仍可独立运行；prepare_audit.py 会更新其所在目录的 original_hashes.json。
+直接运行上述脚本会覆盖根目录对应的 data/ 和 figures/。复核论文结果时，建议使用前述推荐方式，将输出保存到独立目录。历史核查程序仍可单独运行；prepare_audit.py 会更新其所在目录的 original_hashes.json。
 
 ## 常见问题
 
