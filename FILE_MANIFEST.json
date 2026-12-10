@@ -26,8 +26,8 @@
   },
   {
     "file": "CHANGELOG.md",
-    "bytes": 1422,
-    "sha256": "ee448540e52a0a6099d1735b714e2e2aec66749f8ebd3f2859850a9d74fc1498"
+    "bytes": 1576,
+    "sha256": "6a160439bdc4199ba3e13efdd2f95fcff5129e4a1a9e7a2be35d2936ff6348f5"
   },
   {
     "file": "CITATION.cff",
@@ -41,8 +41,8 @@
   },
   {
     "file": "README.md",
-    "bytes": 6448,
-    "sha256": "2b2f84fba5a509db6898721591f7c46be82291cf9d4aba999c9232dc11d06d1d"
+    "bytes": 6485,
+    "sha256": "46590e8d77b45608852d6a4396ee9d00ef7cb3468ee13b308868dda767e2fddd"
   },
   {
     "file": "RIGHTS.md",
@@ -51,8 +51,8 @@
   },
   {
     "file": "RUNNING.md",
-    "bytes": 5808,
-    "sha256": "3601b7d8506115e473e097a38367f0b0ec708933d6702d3e59b91ed77cd3be9f"
+    "bytes": 5845,
+    "sha256": "7d6abfb01b35a52785144390b51a0e0e1c9f7daabc4bf882f5839b1bebc0c123"
   },
   {
     "file": "SOURCE_NOTES.md",
@@ -401,8 +401,8 @@
   },
   {
     "file": "plot_paper.py",
-    "bytes": 19925,
-    "sha256": "b9d22d4b9c285c2b0ac1ed2018a34321459838b37e8e10ff27d395b72729663c"
+    "bytes": 19971,
+    "sha256": "640f915dd5073c32d10fcaf8403f5f1de41b279acfd782d03c265dcedf88dfae"
   },
   {
     "file": "requirements.txt",

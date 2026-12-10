@@ -22,10 +22,10 @@ from matplotlib.offsetbox import TextArea, HPacker, AnchoredOffsetbox
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'data'; FIG=ROOT/'figures'; AUX=ROOT/'figure_data'
 AUX.mkdir(exist_ok=True)
-FONT=next((f for f in ['Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','SimHei']
+FONT=next((f for f in ['Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','SimHei','Noto Sans CJK JP','Noto Sans CJK TC']
            if any(x.name==f for x in fm.fontManager.ttflist)),None)
 if FONT is None:
-    raise RuntimeError('Install a CJK font: Microsoft YaHei or Noto Sans CJK SC.')
+    raise RuntimeError('Install a CJK font: Microsoft YaHei or the Noto Sans CJK family.')
 plt.rcParams.update({
     'font.family':FONT,'font.size':8.5,'axes.titlesize':9,'axes.labelsize':8.5,
     'xtick.labelsize':8,'ytick.labelsize':8,'legend.fontsize':8,

@@ -39,7 +39,7 @@ python plot_paper.py
 ## 常见问题
 
 - Windows 找不到 python：使用 py -3.11；已激活虚拟环境时使用 python。
-- 缺少中文字体：快速测试不受影响。完整绘图需要 Microsoft YaHei、Noto Sans CJK SC、Noto Sans SC 或 SimHei；Ubuntu 可安装 fonts-noto-cjk。
+- 缺少中文字体：快速测试不受影响。完整绘图需要 Microsoft YaHei、Noto Sans CJK（优先 SC，兼容 JP/TC 字体面）、Noto Sans SC 或 SimHei；Ubuntu 可安装 fonts-noto-cjk。
 - 文件清单不匹配：先检查 git diff，确认改动来源，不要直接刷新清单掩盖未知变化。
 - 回归比较失败：检查参数、种子、单位、采样周期和依赖，查看输出目录的日志；不要把所有差异直接归因于浮点误差。
 

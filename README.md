@@ -60,7 +60,7 @@ python tools/reproduce.py --mode smoke
 python tools/reproduce.py --mode full
 ```
 
-中文图形需要 Microsoft YaHei、Noto Sans CJK SC、Noto Sans SC 或 SimHei。Ubuntu 可用 `sudo apt-get install fonts-noto-cjk`。快速测试不需要中文字体。计算仅使用 CPU。
+中文图形需要 Microsoft YaHei、Noto Sans CJK（优先 SC，兼容 JP/TC 字体面）、Noto Sans SC 或 SimHei。Ubuntu 可用 `sudo apt-get install fonts-noto-cjk`。快速测试不需要中文字体。计算仅使用 CPU。
 
 每次运行生成独立目录，并检查仓库中原始数据和图形的哈希保持不变。可以用 `--output build/my-run` 指定**尚不存在**的目录；已有目录会被拒绝，避免覆盖证据。更多命令、单位与故障排查见 [RUNNING.md](RUNNING.md)。
 
