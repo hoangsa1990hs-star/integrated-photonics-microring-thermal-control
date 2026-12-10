@@ -4,7 +4,7 @@
 
 [![运行检查](https://github.com/hoangsa1990hs-star/integrated-photonics-microring-thermal-control/actions/workflows/verify.yml/badge.svg)](https://github.com/hoangsa1990hs-star/integrated-photonics-microring-thermal-control/actions/workflows/verify.yml)
 
-本仓库保存集成光子学课程论文《面向 CW-WDM 光互连的双微环滤波与温漂补偿——等带宽级联与受限热解耦的联合设计》的配套材料，包括仿真程序、计算参数、数据、图表和运行说明。
+本仓库保存集成光子学课程论文《双微环滤波与温漂补偿》的配套材料，包括仿真程序、计算参数、数据、图表和运行说明。
 
 论文围绕 CW-WDM 光互连中的微环滤波和温漂问题，分析等带宽双微环级联、失谐估计及受功率约束的热串扰补偿。仓库中的结果均来自所述模型的数值计算。
 

@@ -26,13 +26,13 @@
   },
   {
     "file": "CHANGELOG.md",
-    "bytes": 1757,
-    "sha256": "266eff9a2a80ac692efef7c00e297d70d9809f6be944625c0ba2d2c965587154"
+    "bytes": 1840,
+    "sha256": "23f4ac14330abaf60f9c1a137ffb51bdfe98e0266cdca7eb518626f2162ad266"
   },
   {
     "file": "CITATION.cff",
-    "bytes": 833,
-    "sha256": "c199df8731d0f32907450075e8c46c1c91ba7b2785af0a9a01ff28ca68133be5"
+    "bytes": 782,
+    "sha256": "1878f7eb805581b1c4eda0609f634aa983fb5e0b72f9995f738131f919a930ab"
   },
   {
     "file": "CONTRIBUTING.md",
@@ -41,8 +41,8 @@
   },
   {
     "file": "README.md",
-    "bytes": 6071,
-    "sha256": "b4194d2fa255b3d7637b562e10988933a54f18b1858d22b941cfc0fe8de05b0e"
+    "bytes": 5991,
+    "sha256": "04c3bfcdf4ec96f3c862c0da94066029dc5daf03534c9a11967452603f81822d"
   },
   {
     "file": "RIGHTS.md",

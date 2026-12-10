@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "如使用本课程论文的配套代码或数据，请注明版本及提交号。"
 type: software
-title: "双微环滤波与温漂补偿：等带宽级联与受限热解耦的联合设计"
+title: "双微环滤波与温漂补偿"
 authors:
   - family-names: "冯"
     given-names: "文喆"
