@@ -96,9 +96,20 @@ def simulate(seed=SEED, b=B_GHZ, s=S_NM_K, eta=ETA,tau=TAU,alpha=ALPHA_DB_CM,
     return dict(t=t,temp=temp,x=x,p=p,e=e,loss=loss,p0=float(p0),b=b)
 
 def settling_us(run, threshold=1):
+    """Recovery in 6 <= t < 8 ms, in microseconds; None means censored.
+
+    Zero means no threshold excursion. Recovery requires every remaining
+    sample in the observation window to stay below the threshold.
+    """
     ix=np.where((run['t']>=.006)&(run['t']<.008))[0]
+    if len(ix)==0 or not np.all(np.isfinite(run['loss'][ix])):
+        raise ValueError('Recovery requires a nonempty, finite observation window')
     bad=ix[run['loss'][ix]>threshold]
-    return 0. if len(bad)==0 else (run['t'][bad[-1]+1]-.006)*1e6
+    if len(bad)==0:
+        return 0.
+    if bad[-1]==ix[-1]:
+        return None
+    return (run['t'][bad[-1]+1]-.006)*1e6
 
 def main():
     peak=((B_GHZ-BI_GHZ)/B_GHZ)**2

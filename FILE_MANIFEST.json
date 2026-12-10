@@ -5,24 +5,59 @@
     "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
   },
   {
+    "file": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 521,
+    "sha256": "394858cc587aa8fca013f4b966cc916f4e0618aa85cbae3f5f922f16f4be312e"
+  },
+  {
+    "file": ".github/pull_request_template.md",
+    "bytes": 398,
+    "sha256": "4efcf6ced220578cc4ee7f8e6522e9e3ec8692440e56c89284276b2d6822a7c9"
+  },
+  {
+    "file": ".github/workflows/verify.yml",
+    "bytes": 2096,
+    "sha256": "9385bf1d1e0c0c700fc16f48baf8c79a39da23582235624a46d2198ad0114c04"
+  },
+  {
     "file": ".gitignore",
-    "bytes": 119,
-    "sha256": "2d1b4e3bbfc8a77e3ae73caa5dc9a00be16aa9790ae99f13a58fb686743667b5"
+    "bytes": 167,
+    "sha256": "214c644cba2158d56ce9a30ca4bb2c0b8a5796853ebcc9d3691e66403b8838c2"
+  },
+  {
+    "file": "CHANGELOG.md",
+    "bytes": 1422,
+    "sha256": "ee448540e52a0a6099d1735b714e2e2aec66749f8ebd3f2859850a9d74fc1498"
+  },
+  {
+    "file": "CITATION.cff",
+    "bytes": 835,
+    "sha256": "6609cfd639a963d07049f57b26abcb535b56e84fcc56d9566e1830dd1dd87805"
+  },
+  {
+    "file": "CONTRIBUTING.md",
+    "bytes": 1635,
+    "sha256": "3bf4eed7aafbb11ee1eb957408aa50fe4497ff35713be687b0ad4f5c63411b16"
   },
   {
     "file": "README.md",
-    "bytes": 3995,
-    "sha256": "ed44da8bc89f5940feb8371d777fc8e8dc6b350d0689939cf6caf768ca3c4150"
+    "bytes": 6448,
+    "sha256": "2b2f84fba5a509db6898721591f7c46be82291cf9d4aba999c9232dc11d06d1d"
+  },
+  {
+    "file": "RIGHTS.md",
+    "bytes": 620,
+    "sha256": "2f77f7c9d759b629da82dff4bb7f7386c5f0c0c2fab7f44f8a45616e407a7c3f"
   },
   {
     "file": "RUNNING.md",
-    "bytes": 3260,
-    "sha256": "d7eeabc42d0079624844abe138e9ea9fdd5a636ae68cd7c8e16eb4600b114134"
+    "bytes": 5808,
+    "sha256": "3601b7d8506115e473e097a38367f0b0ec708933d6702d3e59b91ed77cd3be9f"
   },
   {
     "file": "SOURCE_NOTES.md",
-    "bytes": 7004,
-    "sha256": "b093f323f87fdc8c20d6b97a2c5e5156bac1d805faeb2c805b281b48bf646b2d"
+    "bytes": 7019,
+    "sha256": "12f3b468ffda941a1d716c593483f635cacc137532d961a2f83fbae0e3ecbd54"
   },
   {
     "file": "appendix_code/diagram_dual.tex",
@@ -46,13 +81,13 @@
   },
   {
     "file": "audits/reliability-20261209/audit_additional.py",
-    "bytes": 4005,
-    "sha256": "eb562088927adc0767424bd806037211bfa2785e8ace227b43ce69790c901369"
+    "bytes": 4148,
+    "sha256": "1c92d35e89319e672780f83ed73b7f2e565639924103a5b5031729944e0b7342"
   },
   {
     "file": "audits/reliability-20261209/audit_numeric.py",
-    "bytes": 12348,
-    "sha256": "5447e4182cfadaca0d5c6ba8dc6491c4d504a4c2abafd0905be56483b7986ddb"
+    "bytes": 12751,
+    "sha256": "47d19dac5ed7a2876b6aa7b9551e62cef39b6ff0a2296ede3323c2f291216948"
   },
   {
     "file": "audits/reliability-20261209/numeric_checks.json",
@@ -183,6 +218,26 @@
     "file": "data/spectrum.csv",
     "bytes": 525357,
     "sha256": "3f38c2e072bd2bfeb18402ff1a8769578fd99aed922c8f89257abd79f06c3cf9"
+  },
+  {
+    "file": "docs/data-schema.md",
+    "bytes": 5381,
+    "sha256": "801709f67d333aca2607964fbf46f86567813d28fa3f02a74ef9381bef09ac02"
+  },
+  {
+    "file": "docs/maintenance.md",
+    "bytes": 1621,
+    "sha256": "213fe943c5a3f73534d0d20e3e9e06ec242d60d4ab57405cef84ee6d0fcd8700"
+  },
+  {
+    "file": "docs/model.md",
+    "bytes": 2794,
+    "sha256": "7052e7f138afe8a8bed0aa72ce6b5327f19bab68215a044f97cc626a92c60c7b"
+  },
+  {
+    "file": "docs/results.md",
+    "bytes": 3295,
+    "sha256": "c740a88058a579cea5644c1c6919cad228815590ba481e5aeb48359d114940c6"
   },
   {
     "file": "figure_data/dual_probe_response.csv",
@@ -356,12 +411,27 @@
   },
   {
     "file": "simulate.py",
-    "bytes": 13414,
-    "sha256": "2d8f7a640170b4f09188e73f85d3b97a5e44526bb465bc46e5b19b6a3724e568"
+    "bytes": 13840,
+    "sha256": "531703686e31856a6b927cd1129db950802c26e07987ca58b52c3604917817fb"
+  },
+  {
+    "file": "tests/test_physics.py",
+    "bytes": 5296,
+    "sha256": "6bbfa29a1efd2ebe5b36964f7b48947ffd4a99a029e31485bd0e0c310b1de142"
+  },
+  {
+    "file": "tools/check_repository.py",
+    "bytes": 1875,
+    "sha256": "951e01c0bb7a8c8461acf161577439416e91c56aa4915ec32b49fd645cd78c3f"
+  },
+  {
+    "file": "tools/reproduce.py",
+    "bytes": 7993,
+    "sha256": "dafa204a364eaedb6990a3c13bf2fa11ca6e4376cf6e82a8ba8ac9124d0ef688"
   },
   {
     "file": "数据可靠性核查报告.md",
-    "bytes": 10784,
-    "sha256": "0651b770c02c0518bc0900d6d8b7ca7c6feb97e62523a60c641a24a110ad8183"
+    "bytes": 11058,
+    "sha256": "1bfcc1837b866edcbee166eed75ad60dbd1559fa0814e189153b86b915152f3d"
   }
 ]

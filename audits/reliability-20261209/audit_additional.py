@@ -64,9 +64,11 @@ summary={'original_paired_comparisons':comparison,
 t=np.arange(1201)*1e-5
 never_recovered={'t':t,'loss':np.ones_like(t)*2}
 latent={'test':'loss remains 2 dB throughout the entire observation window',
-        'original_single_helper_returns_us':single.settling_us(never_recovered),
+        'single_helper_returns_us':single.settling_us(never_recovered),
+        'recovery_censored':single.settling_us(never_recovered) is None,
         'correct_interpretation':'censored: not recovered within the 2 ms observation window',
         'current_published_200_samples_affected':False}
+assert latent['recovery_censored'], 'Never-recovered samples must be censored'
 (A/'additional_checks.json').write_text(json.dumps(
     dict(summary=summary,noise_seed_cases=seed_rows,full_interval_paired_IAE=full.tolist(),
          latent_recovery_issue=latent),ensure_ascii=False,indent=2),encoding='utf8')

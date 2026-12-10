@@ -74,6 +74,6 @@
 
 ## 图表视觉修订的来源
 
-`plot_paper.py` 是本任务新增的 AI 辅助绘图脚本，读取既有 CSV/JSON，不使用第三方图片或额外实验数据。双探针响应曲线按正文公式与已有参数计算，点列另存 `figure_data/dual_probe_response.csv`。其余曲线和样本均来自原始模型输出；逐图映射见 `FIGURE_NOTES.md`。
+`plot_paper.py` 是本任务新增的 AI 辅助绘图脚本，读取既有 CSV/JSON，不使用第三方图片或额外实验数据。双探针响应曲线按正文公式与已有参数计算，点列另存 `figure_data/dual_probe_response.csv`。其余曲线和样本均来自原始模型输出；逐图映射见 `figure_data/figure_checks.json`。
 
 后续按用户要求采用 academic-figure 的 `materials-pastel` 参考风格。来源是用户此前提供并于 2026-12-08 保存的材料性能多面板参考图，样式条目为 `references/reference-image-styles.md`，原始 HEX 为 `references/reference-palettes.json`；派生线色算法改写自同一 skill 的 `scripts/reference_style.py` 并内联于本项目。参考图没有提供可核验的论文书目信息，故不推断其作者或期刊，也不将其列为本文技术证据。仅迁移柔和分类配色、细框、细线与面板排版；未复制参考图片、数据、统计标注或水印。

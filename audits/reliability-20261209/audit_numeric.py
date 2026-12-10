@@ -27,26 +27,28 @@ def check_close(actual, expected, tolerance=1e-9):
         raise AssertionError((err, tolerance))
     return err
 
-def main():
+def main(skip_rerun=False):
     report = {}
     # Reproducibility checks compare all data, not PDF creation metadata.
     reruns = []
-    for original in sorted(DATA.iterdir()):
-        recreated = AUDIT / "rerun/data" / original.name
-        if original.name == "environment.json":
-            a=json.loads(original.read_text(encoding="utf8"));b=json.loads(recreated.read_text(encoding="utf8"))
-            reruns.append(dict(file=original.name, same_scientific_environment=
-                all(a[k]==b[k] for k in ["python","numpy","scipy","matplotlib","seed"])))
-        else:
-            same=original.read_bytes()==recreated.read_bytes()
-            if not same:
-                # JSON number values are an additional check if serialization changed.
-                if original.suffix==".json":
-                    assert json.loads(original.read_text(encoding="utf8"))==json.loads(recreated.read_text(encoding="utf8")),original.name
-                else:
-                    raise AssertionError("Rerun differs: "+original.name)
-            reruns.append(dict(file=original.name, byte_identical=same))
+    if not skip_rerun:
+        for original in sorted(DATA.iterdir()):
+            recreated = AUDIT / "rerun/data" / original.name
+            if original.name == "environment.json":
+                a=json.loads(original.read_text(encoding="utf8"));b=json.loads(recreated.read_text(encoding="utf8"))
+                reruns.append(dict(file=original.name, same_scientific_environment=
+                    all(a[k]==b[k] for k in ["python","numpy","scipy","matplotlib","seed"])))
+            else:
+                same=original.read_bytes()==recreated.read_bytes()
+                if not same:
+                    # JSON number values are an additional check if serialization changed.
+                    if original.suffix==".json":
+                        assert json.loads(original.read_text(encoding="utf8"))==json.loads(recreated.read_text(encoding="utf8")),original.name
+                    else:
+                        raise AssertionError("Rerun differs: "+original.name)
+                reruns.append(dict(file=original.name, byte_identical=same))
     report["rerun"]=reruns
+    report["rerun_comparison_skipped"]=skip_rerun
 
     # Independent complex-amplitude formulation of a symmetric add/drop ring.
     c=299792458.
@@ -230,4 +232,7 @@ def main():
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__=="__main__":
-    main()
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--skip-rerun",action="store_true",help="Skip duplicate rerun comparison; keep every independent physics check")
+    main(skip_rerun=parser.parse_args().skip_rerun)

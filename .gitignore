@@ -11,3 +11,7 @@ qa_visual/
 *.out
 *.toc
 .venv/
+build/
+.pytest_cache/
+*.egg-info/
+.DS_Store
